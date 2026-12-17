@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Gilded Dash",
+    "slug": "gilded-dash",
+    "genre": "runner",
+    "seed": 619195092,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_rocks",
+        "name": "Falling Rocks",
+        "desc": "Rocks that rain down faster over time"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "free_slide",
+        "name": "Free Slide",
+        "desc": "Slide sideways with momentum"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "distance_ramp",
+        "name": "Distance Ramp",
+        "desc": "Survive as long as you can while it speeds up",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Dodge everything and last as long as you can. It keeps getting faster."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "cartoon",
+        "name": "Cartoon",
+        "desc": "Round, friendly shapes with bold outlines",
+        "extra": {
+          "font": "\"Trebuchet MS\", \"Comic Sans MS\", \"Chalkboard SE\", sans-serif",
+          "frame": "solid",
+          "radius": "24px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "crimson_grid",
+        "name": "Crimson Grid",
+        "desc": "Crimson on dark wine, sharp saw-wave sound",
+        "extra": {
+          "accent": "#FF3366",
+          "bg": "#1A050B",
+          "danger": "#FFD166",
+          "root": "98.0",
+          "scale": "0, 2, 3, 5, 7, 8, 10",
+          "tempo": "136",
+          "text": "#FFD9E2",
+          "wave": "Saw"
+        }
+      }
+    },
+    "params": {
+      "hazards": 4,
+      "height": 15,
+      "hue_shift": 24,
+      "lanes": 5,
+      "targets": 5,
+      "tick_ms": 102,
+      "tone_shift": -4,
+      "turn_limit": 776,
+      "width": 11
+    },
+    "description": "Gilded Dash is a dodging game with Free Slide movement, Falling Rocks as hazards and Distance Ramp rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "3a7cacee1af70dd3a5e60be400e33c347717085224e863c8a9c9d80cd2198f55",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "gilded_dash/__init__.py",
+    "gilded_dash/__main__.py",
+    "gilded_dash/base.py",
+    "gilded_dash/game.py",
+    "gilded_dash/audio.py",
+    "gilded_dash/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
